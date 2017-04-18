@@ -7,7 +7,7 @@ To use:
 2. Either download the executable from /SaveMod20XX/bin/Release/ or compile the source code yourself
 3. Run the program once with no arguments to generate a default XML settings file
 4. Configure the elements you wish to enable/disable in the settings file using a text editor 
-     (preferably one with XML code coloring support, such as the fabulous Notepad++)
+     (preferably one with XML code coloring support, such as the fabulous [Notepad++](https://notepad-plus-plus.org/))
 5. Drag-and-drop your 20XX save file onto the executable (or provide it's full filepath as the singular argument to the program)
 
 
