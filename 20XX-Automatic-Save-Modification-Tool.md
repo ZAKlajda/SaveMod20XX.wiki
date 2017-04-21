@@ -12,4 +12,4 @@ This application is able to modify the key portions of the 20XX save file to ena
 > Your 20XX save file is located in \Documents\20XX\. The file is called 20xxalphav64.sav. The tool will automatically make a backup of the last save-file it modified in case you want to undo any changes you make. Note that it will always replace the previous backup every time, so if you want a pre-edit save file for posterity, you'll want to move it somewhere else before running the program a second time.
 
 
-In the future, when item flags and locations within the file change, simply adjust the values within the settings file to continue to use the program. 
+In the future, when new items are added or when item flags and locations within the file change, simply adjust the values within the settings file to continue to use the program. No need to recompile!
