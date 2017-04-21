@@ -13,3 +13,6 @@ This application is able to modify the key portions of the 20XX save file to ena
 
 
 In the future, when new items are added or when item flags and locations within the file change, simply adjust the values within the settings file to continue to use the program. No need to recompile!
+
+
+Special thanks to Steam user Zero for his helpful guide, without which this probably would never have happened: http://steamcommunity.com/sharedfiles/filedetails/?id=776854746
