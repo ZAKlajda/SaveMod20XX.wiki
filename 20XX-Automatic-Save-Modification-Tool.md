@@ -16,7 +16,7 @@ The program will look in the default file location for your save game. If it can
 > Your 20XX save file is located in \Documents\20XX\. The file is called 20xxalphav64.sav. The tool will automatically make a backup of the old save-file every time it is modified, in case you want to undo any changes you make. Note that it will add an incrementing counter to previous backup every time, so the latest backup will (usually) have the largest number at the end.
 
 
-In the future, when new items are added or when item flags and locations within the file change, simply adjust the values within the settings file to continue to use the program. No need to recompile!
+In the future, when new items are added or when item flags and locations within the file change, simply adjust the values within the **XML settings file** to continue to use the program. No need to recompile! Any items with the name "Unknown" will not appear in the GUI.
 
 
 ### Special thanks to Steam user Zero for [his helpful guide](http://steamcommunity.com/sharedfiles/filedetails/?id=776854746), without which this probably would never have happened.
